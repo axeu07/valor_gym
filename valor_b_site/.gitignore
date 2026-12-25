@@ -52,3 +52,6 @@ next-env.d.ts
 /scripts/barbell/node_modules/
 /scripts/barbell/package-lock.json
 /scripts/barbell/out/
+
+# copy of ../mockups made by scripts/vercel-site.mjs
+/site/
