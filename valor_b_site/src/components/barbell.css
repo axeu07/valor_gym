@@ -1,0 +1,31 @@
+/* Loaded barbell (Barbell.tsx): rendered layers placed in cqw units, so any copy scales as one piece. */
+.bell { position: relative; width: 100%; aspect-ratio: 1 / 0.8; container-type: inline-size; }
+.bb-part, .bb-v { position: absolute; display: block; }
+.bb-part img { display: block; width: 100%; height: 100%; max-width: none; user-select: none; }
+
+/* hero: once the V has landed, the bar draws out from it and the plates slide on, inside pair first */
+html:not([data-intro]) .hero .hero-bell .bb-shaft { animation: bb-draw 0.5s var(--ease) both; }
+html:not([data-intro]) .hero .hero-bell .bb-sleeves { animation: bb-draw 0.7s 0.1s var(--ease) both; }
+html:not([data-intro]) .hero .hero-bell .bb-plate { animation: bb-load 0.75s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+.bb-0, .bb-1 { --from: -46cqw; }
+.bb-2, .bb-3 { --from: 46cqw; }
+.hero .hero-bell .bb-1 { animation-delay: 0.45s !important; }
+.hero .hero-bell .bb-2 { animation-delay: 0.6s !important; }
+.hero .hero-bell .bb-0 { animation-delay: 0.85s !important; }
+.hero .hero-bell .bb-3 { animation-delay: 1s !important; }
+html:not([data-intro]) .hero .hero-bell .bb-clip-l { --from: -8cqw; animation: bb-load 0.35s 1.55s var(--ease) both; }
+html:not([data-intro]) .hero .hero-bell .bb-clip-r { --from: 8cqw; animation: bb-load 0.35s 1.65s var(--ease) both; }
+@keyframes bb-draw { from { clip-path: inset(-20% 50%); } to { clip-path: inset(-20% 0); } }
+@keyframes bb-load { from { transform: translateX(var(--from)); opacity: 0; } 40% { opacity: 1; } }
+
+/* every few seconds the plates knock together, as if the bar was picked up */
+.hero-bell .bb-plate img { animation: bb-knock 9s ease-in-out 5s infinite; }
+.bb-0 img { --k: -0.7cqw; }
+.bb-1 img { --k: -0.3cqw; }
+.bb-2 img { --k: 0.3cqw; }
+.bb-3 img { --k: 0.7cqw; }
+@keyframes bb-knock { 0%, 88%, 100% { transform: none; } 91% { transform: translateX(var(--k)); } 93% { transform: none; } 95% { transform: translateX(calc(var(--k) * 0.4)); } 97% { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bell .bb-plate img, .hero .hero-bell * { animation: none !important; }
+}

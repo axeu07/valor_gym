@@ -1,0 +1,151 @@
+/* Valor brand parts shared across the page: logo, V, truss roof, bar progress, intro, stamp, plate discs. */
+.mark { display: block; overflow: visible; }
+.mark path, .truss-v path { fill: #e0140c; }
+
+/* logo: V + wordmark share the 3271 x 776 box */
+.logo { position: relative; display: block; width: 148px; aspect-ratio: 3271 / 776; }
+.logo .mark { position: absolute; left: 0; top: 0; width: 39.804%; height: 100%; }
+.logo-wordmark { position: absolute; inset: 0; width: 100%; height: 100%; }
+@media (min-width: 1024px) { .logo { width: 168px; } }
+.footer-brand .logo { width: 200px; }
+
+/* intro */
+.intro-stage { width: min(78vw, 820px); }
+.intro-stage .logo { width: 100%; }
+.intro-flash { position: absolute; left: 19.5%; top: 50%; width: 46vmin; height: 46vmin; margin: -23vmin 0 0 -23vmin; border-radius: 50%; background: radial-gradient(circle, rgb(255 230 228 / 0.9), rgb(224 20 12 / 0.55) 35%, transparent 70%); opacity: 0; pointer-events: none; }
+html[data-intro="pending"] .intro .mark path, html[data-intro="pending"] .intro .logo-wordmark { opacity: 0; }
+
+/* truss roof */
+.truss { display: block; width: 100%; }
+.truss path { vector-effect: non-scaling-stroke; }
+.truss-web, .truss-arch { fill: none; }
+.truss-0 .truss-web { stroke: #242629; stroke-width: 1; }
+.truss-0 .truss-arch { stroke: #2c2e32; stroke-width: 2.5; }
+.truss-1 .truss-web { stroke: #34363a; stroke-width: 1.2; }
+.truss-1 .truss-arch { stroke: #3f4246; stroke-width: 3; }
+.truss-2 .truss-web { stroke: #4a4d52; stroke-width: 1.5; }
+.truss-2 .truss-arch { stroke: #6b6f74; stroke-width: 4; }
+
+/* bar progress */
+.bar-progress svg { width: 84px; height: 42px; }
+.bar-progress { border-radius: 14px; padding: 8px 12px; }
+.bp-bar { fill: #7c8085; }
+.bp-plate { fill: #2b2d30; stroke: rgb(245 245 242 / 0.25); stroke-width: 0.6; }
+.bp-fill { --p: 0; fill: var(--chalk); transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--p)); transition: transform 0.15s linear; }
+.bp-v path { fill: #7c8085; transition: fill 0.5s; }
+.bar-progress.is-centre .bp-v path { fill: var(--red); }
+
+/* stamp: a red plate with the V */
+.stamp { position: absolute; right: 18px; top: 18px; width: 68px; height: 68px; display: grid; place-content: center; justify-items: center; gap: 3px; border: 3px solid #d0130b; border-radius: 50%; box-shadow: inset 0 0 0 3px transparent, inset 0 0 0 4px #d0130b; color: #d0130b; font-family: var(--ff-display), Impact, sans-serif; font-size: 11px; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; text-align: center; transform: rotate(-8deg); opacity: 0.35; transition: opacity 0.3s, transform 0.4s var(--ease); }
+.stamp .mark { width: 24px; }
+.stamp.is-stamped { opacity: 0.95; transform: rotate(-12deg); animation: stamp-slam 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+@keyframes stamp-slam { 0% { opacity: 0; transform: rotate(-20deg) scale(2.6); } 60% { opacity: 1; transform: rotate(-12deg) scale(0.9); } 100% { opacity: 0.95; transform: rotate(-12deg) scale(1); } }
+@media (prefers-reduced-motion: reduce) { .stamp.is-stamped { animation: none; } }
+
+/* hero */
+.hero-bell { width: min(82vw, 380px); }
+@media (min-width: 768px) { .hero-bell { width: min(52vw, 460px); } }
+@media (min-width: 1024px) { .hero-bell { width: min(35vw, 66vh, 640px); } }
+.nav-status { display: none; }
+@media (min-width: 1360px) { .nav-status { display: inline-flex; } }
+
+/* ── 02: photo plates. Phones and reduced motion: 2 x 2, all meeting at the hub. ── */
+.ph-bar { position: absolute; left: -4%; right: -4%; top: 50%; height: 14px; margin-top: -7px; border-radius: 4px; background: linear-gradient(180deg, #f4f5f6, #a9adb1 45%, #54575b); }
+.pc { border: clamp(8px, 1vw, 16px) solid #1b1c1f; box-shadow: 0 0 0 1.5px rgb(245 245 242 / 0.28), 0 24px 50px rgb(0 0 0 / 0.5); background: #1b1c1f; }
+.pc::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1.5px rgb(245 245 242 / 0.3); pointer-events: none; }
+.pc-media { border-radius: 50%; overflow: hidden; opacity: 0.78; }
+.pc-courage { left: 3%; top: 3%; }
+.pc-discipline { right: 3%; top: 3%; }
+.pc-power { left: 3%; bottom: 3%; }
+.pc-determination { right: 3%; bottom: 3%; }
+.pc-courage .pc-label { justify-content: flex-start; align-items: flex-start; }
+.pc-discipline .pc-label { justify-content: flex-start; align-items: flex-end; text-align: right; }
+.pc-power .pc-label { justify-content: flex-end; align-items: flex-start; }
+.pc-determination .pc-label { justify-content: flex-end; align-items: flex-end; text-align: right; }
+.pc-label { padding: 17%; }
+.ph-hub { position: absolute; left: 50%; top: 50%; z-index: 6; width: 19%; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%) scale(0.4); opacity: 0; display: grid; place-items: center; background: radial-gradient(circle at 40% 32%, #ffffff, #d8dadc 45%, #8b8f94); box-shadow: 0 0 0 5px #141416, 0 14px 34px rgb(0 0 0 / 0.55); transition: transform 0.6s cubic-bezier(0.2, 1.5, 0.4, 1), opacity 0.3s; }
+.ph-hub .mark { width: 56%; margin-top: 8%; }
+.ph-stage.is-met .ph-hub { transform: translate(-50%, -50%); opacity: 1; }
+.ph-total { display: none; }
+
+/* desktop: plates slide onto the sleeve one after another as you scroll */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .ph-stage { aspect-ratio: 1.12; width: min(46vw, 82vh); }
+  .ph-stage .pc { --x: calc(var(--i) * 12.4%); left: var(--x); right: auto; top: 50%; bottom: auto; width: 62%; margin-top: -31%; border-width: clamp(12px, 1.3vw, 22px); transition: transform 0.85s cubic-bezier(0.2, 0.9, 0.25, 1.06), opacity 0.35s; }
+  .ph-stage .pc.is-waiting { transform: translateX(70%); opacity: 0; }
+  .ph-stage .pc.is-loaded .pc-media { opacity: 0.4; }
+  .ph-stage .pc.is-on { transform: none; box-shadow: 0 0 0 1.5px rgb(245 245 242 / 0.4), -26px 0 50px rgb(0 0 0 / 0.55); }
+  .ph-stage .pc-label { display: none; }
+  .ph-stage .ph-hub { left: 68.2%; width: 17%; }
+  .ph-total { position: absolute; left: 68.2%; bottom: 1%; z-index: 6; display: block; transform: translate(-50%, 12px); font-family: var(--ff-display), Impact, sans-serif; font-size: clamp(28px, 3vw, 52px); line-height: 1; text-transform: uppercase; opacity: 0; transition: opacity 0.4s 0.2s, transform 0.5s var(--ease) 0.2s; text-shadow: 0 2px 14px #000; }
+  .ph-stage.is-met .ph-total { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* opening countdown (nav chip uses .status; the board sits with the coaches) */
+.cd { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.cd div { padding: 10px 4px 8px; border-radius: 8px; background: var(--ink); border: 1px solid rgb(245 245 242 / 0.12); text-align: center; }
+.cd b { display: block; font-family: var(--ff-display), Impact, sans-serif; font-weight: 400; font-size: clamp(28px, 2.6vw, 42px); line-height: 1; font-variant-numeric: tabular-nums; }
+.cd span { font-family: var(--ff-mono), monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ash); }
+.cd.is-open { display: block; padding: 14px; border-radius: 8px; background: var(--red); color: #fff; font-family: var(--ff-display), Impact, sans-serif; font-size: 28px; line-height: 1; text-transform: uppercase; text-align: center; }
+.tt-row.is-done .tt-name { color: rgb(245 245 242 / 0.72); }
+
+/* 3D render labels on pictures */
+.shot-tag { position: absolute; left: 10px; bottom: 10px; z-index: 2; background: rgb(10 10 11 / 0.82); color: var(--chalk); }
+.pg-media > .shot-tag { display: inline-flex; width: auto; height: auto; }
+
+/* platform: oversized V drifting behind the cards */
+#platform .lift-mark { right: -4vw; bottom: -4vh; width: clamp(280px, 48vw, 760px); }
+#platform .lift-mark .mark path { fill: rgb(245 245 242 / 0.05); }
+
+/* seam */
+.seam-mark .mark { width: 34px; }
+
+/* plans + pass */
+.pl-feature-name { margin-bottom: -10px; }
+.pl-tel, .bk-call { align-self: flex-start; font-size: 14px; font-weight: 700; color: var(--chalk); text-underline-offset: 4px; padding-block: 4px; }
+.bk-call { font-size: 17px; }
+.pl-tel:hover, .bk-call:hover { color: var(--red-ink); }
+
+/* footer */
+.ft-word { width: clamp(190px, 17vw, 320px); aspect-ratio: 3271 / 776; }
+.ft-word-outline { width: 100%; height: 100%; opacity: 0.16; }
+.ft-word-fill-inner { width: 100%; height: 100%; }
+.footer-v.mark { width: 26px; }
+
+/* section label rule (sections.css clears backgrounds inside .micro) */
+.micro .micro-rule { background: currentColor; }
+
+/* tags that sit on pictures need a solid ground */
+.wash-ph .demo-tag { background: rgb(10 10 11 / 0.82); color: var(--chalk); }
+
+/* bar progress: just the bar; the value names open on hover or keyboard focus */
+.bar-progress ul { position: absolute; left: 0; bottom: calc(100% + 6px); display: flex; padding: 8px 10px; border-radius: 12px; background: rgb(10 10 11 / 0.92); border: 1px solid var(--line); opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0.2s; }
+.bar-progress:hover ul, .bar-progress:focus-within ul { opacity: 1; visibility: visible; }
+.bar-progress button { font-size: 11px; padding-block: 5px; }
+html.at-footer .bar-progress { opacity: 0; pointer-events: none; }
+
+/* coaches */
+#coaches .ss-role { color: var(--ash); }
+
+/* plans */
+.pl-toggle button { padding-inline: 6px; font-size: 11px; letter-spacing: 0.04em; white-space: nowrap; }
+.plans .pl-price > span:first-child { text-transform: uppercase; }
+.plans .pl-per { color: #b9bcbf; }
+.plans .pl-grid .btn { padding-inline: 16px; font-size: 14px; white-space: nowrap; }
+.pg-tab, .ticket-title { text-transform: uppercase; }
+
+/* the scroll cue sits right of centre, clear of the zone capsules */
+@media (min-width: 1024px) { .hero-scroll { left: 72%; } }
+
+/* stamps: two short lines inside the plate, and small enough on phones to clear the fields */
+#plans .pl-stamp span { width: min-content; }
+#plans .pl-stamp { font-size: 13px; gap: 1px; }
+#plans .pl-stamp .mark { width: 20px; }
+@media (max-width: 767px) {
+  #plans .pl-stamp { font-size: 10px; }
+  #plans .pl-stamp .mark { width: 15px; }
+  #main #book .stamp { width: 44px; height: 44px; border-width: 2px; font-size: 8px; gap: 1px; transform: rotate(-8deg); }
+  #main #book .stamp .mark { width: 15px; }
+  .bar-progress { left: 12px; bottom: 12px; padding: 5px 8px; border-radius: 10px; }
+  .bar-progress svg { width: 58px; height: 29px; }
+}

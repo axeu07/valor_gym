@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Valor Strength · Find your strength · Gym in Kedarpur, Dehradun</title>
+  <meta name="description" content="Tell us your goal and find your strength: the zones to use, an example week and a plan. Valor Strength opens in Kedarpur, Dehradun on Sunday 27 December 2026. Pre-booking is open for the first 100 members." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#F5F5F2" />
+  <link rel="icon" href="../shared/brand/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../shared/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- The intro plays on every visit. -->
+  <script>
+    (function () {
+      var d = document.documentElement; d.classList.add("js");
+      // If main.js never runs (offline, blocked), show everything rather than an empty page.
+      setTimeout(function () { if (!window.__vsReady) { d.classList.remove("js"); d.classList.add("intro-seen"); } }, 6000);
+    })();
+  </script>
+</head>
+<body>
+  <!-- LOADER: the V fills in -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__box">
+      <div class="loader__scan">
+        <span class="logo-mark loader__mark"></span>
+        <i class="loader__line"></i>
+      </div>
+      <div class="loader__read mono">
+        <span id="loaderLabel">Chalk up</span>
+        <b id="loaderPct">00%</b>
+      </div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <span class="nav__progress" aria-hidden="true"><i id="navProgress"></i></span>
+    <div class="nav__inner container">
+      <div class="nav__left">
+        <a class="nav__back mono" href="../" aria-label="Back to all design directions"><span aria-hidden="true">←</span><span class="nav__back-txt">All directions</span></a>
+        <a class="nav__logo" href="#top" aria-label="Valor Strength, back to top">
+          <img src="../shared/brand/logo-light-bg.svg" alt="" width="127" height="30" />
+        </a>
+      </div>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#solutions">Finder</a>
+        <a href="#method">Method</a>
+        <a href="#numbers">Numbers</a>
+        <a href="#building">Zones</a>
+        <a href="#plans">Plans</a>
+        <a href="#book">Pre-book</a>
+      </nav>
+      <div class="nav__right">
+        <span class="status mono" id="navStatus" title=""><i></i><span>Checking…</span></span>
+        <a class="btn btn--red btn--sm nav__cta mag" href="#book" data-book="nav">Pre-book</a>
+        <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE / TABLET MENU -->
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__links" aria-label="Menu">
+      <a href="#solutions">Find your strength</a>
+      <a href="#method">Method</a>
+      <a href="#numbers">Numbers</a>
+      <a href="#building">Five zones</a>
+      <a href="#programmes">Ways to train</a>
+      <a href="#hours">Countdown</a>
+      <a href="#plans">Plans</a>
+      <a href="#results">The build</a>
+      <a href="#book">Pre-book</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--red" href="#book">Pre-book your place</a>
+      <a class="btn btn--line" data-wa="Hi Valor! I have a question." href="#" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="menu__back mono" href="../">← All directions</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 00 · HERO: THE STRENGTH FINDER -->
+    <section class="hero" id="solutions" aria-labelledby="heroTitle" data-live>
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__mesh" aria-hidden="true"><i class="m1"></i><i class="m2"></i><i class="m3"></i></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">New strength gym in Kedarpur, Dehradun</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="line"><span>Find your</span></span>
+            <span class="line"><span><em class="hl">strength.</em></span></span>
+          </h1>
+          <div class="engine" id="engine">
+            <p class="engine__lead mono">Tap a word to change it. The plan rebuilds as you choose.</p>
+            <p class="engine__sentence" id="engineSentence">
+              I want to <span class="nw"><button class="slot" type="button" data-slot="goal" aria-haspopup="listbox" aria-expanded="false"><span class="slot__val">get stronger</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button>.</span>
+              I can train <span class="nw"><button class="slot" type="button" data-slot="days" aria-haspopup="listbox" aria-expanded="false"><span class="slot__val">4 days</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button></span> a week, in the <span class="nw"><button class="slot" type="button" data-slot="time" aria-haspopup="listbox" aria-expanded="false"><span class="slot__val">evenings</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button>.</span>
+              I'm <span class="nw"><button class="slot" type="button" data-slot="exp" aria-haspopup="listbox" aria-expanded="false"><span class="slot__val">new to the gym</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button>.</span>
+            </p>
+            <div class="pop" id="pop" role="listbox" tabindex="-1" hidden></div>
+          </div>
+          <div class="hero__ctas">
+            <a class="btn btn--red btn--lg mag" href="#book" data-book="engine">Pre-book your place <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--lg" data-wa="Hi Valor! I'd like to know more about joining." href="#" target="_blank" rel="noopener">WhatsApp us</a>
+          </div>
+          <ul class="hero__trust mono" id="heroTrust" aria-label="Key facts"></ul>
+        </div>
+
+        <article class="sol" id="sol" aria-labelledby="solTitle">
+          <span class="sol__scan" aria-hidden="true"><i></i></span>
+          <div class="sol__band">
+            <video class="sol__video" id="solVideo" muted playsinline loop preload="auto" aria-hidden="true"></video>
+            <img class="sol__still" id="solStill" alt="" hidden />
+            <div class="sol__shade" aria-hidden="true"></div>
+            <div class="sol__head mono">
+              <span>Your plan</span>
+              <span class="sol__rx" id="solRx">VLR-0000</span>
+            </div>
+            <div class="sol__titles">
+              <h2 class="sol__title" id="solTitle">The Big Three</h2>
+              <p class="sol__sum" id="solSum"></p>
+            </div>
+          </div>
+          <div class="sol__body">
+            <div class="week-wrap">
+              <div class="week__head"><span class="k mono">Your week <span class="tag tag--sample">Example</span></span><span class="floors" id="solFloors" aria-label="Zones you'll use"></span></div>
+              <div class="week" id="solWeek" role="list" aria-label="Your week"></div>
+            </div>
+            <div class="sol__grid">
+              <div class="sol__cell">
+                <span class="k mono">Coaching</span>
+                <b id="solCoach"></b>
+                <small id="solCoachNote"></small>
+              </div>
+              <div class="sol__cell sol__plan">
+                <span class="k mono">Suggested length</span>
+                <b id="solPlan"></b>
+                <small id="solPlanNote"></small>
+              </div>
+              <div class="sol__cell sol__cell--wide">
+                <span class="k mono">Zones for this goal</span>
+                <ul class="sol__classes" id="solClasses"></ul>
+              </div>
+            </div>
+            <figure class="proj" id="solProj">
+              <figcaption class="proj__cap">
+                <span class="k mono" id="projLabel">12-week projection</span>
+                <b id="projRange"></b>
+              </figcaption>
+              <svg class="proj__svg" id="projSvg" viewBox="0 0 320 96" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <div class="proj__ticks mono" aria-hidden="true"><span>Wk 0</span><span>4</span><span>8</span><span>12</span></div>
+              <p class="proj__note"><span class="tag tag--sample">Sample</span> A general guide for healthy adults, not a promise. Dots mark a check-in every 4 weeks.</p>
+            </figure>
+            <a class="btn btn--ink btn--block" href="#book" data-book="engine">Pre-book with this plan <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="sr-only" id="solLive" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CROSSING TAPES: facts + goals (pick one to rebuild your plan above) -->
+    <section class="tapes" aria-label="Valor Strength facts, and goals to choose from" data-live>
+      <div class="tape tape--ink"><div class="marquee__track ticker__track" id="ticker" data-dir="-1" data-speed="44"></div></div>
+      <div class="tape tape--red"><div class="marquee__track goals__track" id="goalTape" data-dir="1" data-speed="36" role="group" aria-label="Pick a goal to rebuild your plan"></div></div>
+    </section>
+
+    <!-- 01 · THE METHOD -->
+    <section class="method section" id="method" aria-labelledby="methodTitle" data-live>
+      <div class="method__pin">
+        <div class="container method__grid">
+          <div class="method__head">
+            <p class="kicker mono"><span>1</span> The method</p>
+            <h2 class="h2" id="methodTitle">No shortcuts. <span class="soft">Same loop.</span></h2>
+            <p class="lead">Talk, plan, lift, add weight. Then go round again, a little stronger each time.</p>
+            <div class="loop" id="loop">
+              <span class="loop__pulse" id="loopPulse" aria-hidden="true"></span>
+              <svg viewBox="0 0 400 400" class="loop__svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="loopGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#C6110A" />
+                    <stop offset="1" stop-color="#E0140C" />
+                  </linearGradient>
+                </defs>
+                <circle class="loop__track" cx="200" cy="200" r="150" />
+                <circle class="loop__arc" id="loopArc" cx="200" cy="200" r="150" />
+                <g id="loopNodes"></g>
+                <circle class="loop__ghost g3" cx="200" cy="50" r="6" />
+                <circle class="loop__ghost g2" cx="200" cy="50" r="7.5" />
+                <circle class="loop__ghost g1" cx="200" cy="50" r="9" />
+                <circle class="loop__dot" id="loopDot" cx="200" cy="50" r="10" />
+              </svg>
+              <div class="loop__centre">
+                <span class="mono" id="loopNum">1 of 4</span>
+                <b id="loopName">Talk</b>
+              </div>
+            </div>
+          </div>
+          <ol class="steps" id="steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · KNOW YOUR NUMBERS -->
+    <section class="numbers section" id="numbers" aria-labelledby="numbersTitle">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>2</span> Know your numbers</p>
+            <h2 class="h2" id="numbersTitle">Two minutes. <span class="soft">No sign-up.</span></h2>
+          </div>
+          <p class="lead">A first estimate of where you stand: body, food and your best lift. Bring them on your first day.</p>
+        </div>
+        <div class="calc" id="calc">
+          <form class="calc__in card" id="calcForm" onsubmit="return false" aria-label="Your details">
+            <fieldset class="seg-field">
+              <legend class="k mono">Sex</legend>
+              <div class="seg" role="radiogroup" aria-label="Sex">
+                <label><input type="radio" name="sex" value="m" checked /><span>Male</span></label>
+                <label><input type="radio" name="sex" value="f" /><span>Female</span></label>
+              </div>
+            </fieldset>
+            <div class="range-field">
+              <label class="k mono" for="inAge">Age</label>
+              <output class="range__val" for="inAge" id="outAge">30 <small>yrs</small></output>
+              <input type="range" id="inAge" min="16" max="80" step="1" value="30" />
+            </div>
+            <div class="range-field">
+              <label class="k mono" for="inHeight">Height</label>
+              <output class="range__val" for="inHeight" id="outHeight">172 <small>cm</small></output>
+              <input type="range" id="inHeight" min="140" max="205" step="1" value="172" />
+            </div>
+            <div class="range-field">
+              <label class="k mono" for="inWeight">Weight</label>
+              <output class="range__val" for="inWeight" id="outWeight">72 <small>kg</small></output>
+              <input type="range" id="inWeight" min="38" max="160" step="1" value="72" />
+            </div>
+            <fieldset class="seg-field">
+              <legend class="k mono">How active is your week?</legend>
+              <div class="seg seg--wrap" role="radiogroup" aria-label="Activity level" id="actSeg"></div>
+            </fieldset>
+            <fieldset class="seg-field">
+              <legend class="k mono">Goal</legend>
+              <div class="seg" role="radiogroup" aria-label="Goal">
+                <label><input type="radio" name="cgoal" value="lose" checked /><span>Lose fat</span></label>
+                <label><input type="radio" name="cgoal" value="keep" /><span>Maintain</span></label>
+                <label><input type="radio" name="cgoal" value="gain" /><span>Build muscle</span></label>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="calc__out" aria-live="polite">
+            <div class="card tile tile--bmi">
+              <span class="k mono">BMI <span class="tag tag--info">Asian cut-offs</span></span>
+              <div class="big"><b id="oBmi">26.4</b><span id="oBmiCat" class="pill"></span></div>
+              <div class="scale" aria-hidden="true">
+                <span style="--w:8.5" class="s1"></span><span style="--w:4.5" class="s2"></span><span style="--w:2" class="s3"></span><span style="--w:15" class="s4"></span>
+                <i id="oBmiMark"></i>
+              </div>
+              <div class="scale__legend mono" aria-hidden="true"><span>&lt;18.5</span><span>18.5–22.9</span><span>23–24.9</span><span>25+</span></div>
+            </div>
+            <div class="card tile">
+              <span class="k mono">Resting burn<span class="k__x">&nbsp;(BMR)</span></span>
+              <div class="big"><b id="oBmr">1,749</b><small>kcal / day</small></div>
+              <p class="tile__note">Mifflin–St Jeor estimate of what your body burns at rest.</p>
+            </div>
+            <div class="card tile">
+              <span class="k mono">To maintain</span>
+              <div class="big"><b id="oTdee">2,405</b><small>kcal / day</small></div>
+              <p class="tile__note" id="oTdeeNote">Resting burn × your activity level.</p>
+            </div>
+            <div class="card tile tile--goal">
+              <span class="k mono" id="oGoalLabel">For fat loss</span>
+              <div class="big"><b id="oGoal">2,005</b><small>kcal / day</small></div>
+              <div class="ring-row">
+                <svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" class="ring__bg"/><circle cx="22" cy="22" r="18" class="ring__fg" id="oGoalRing"/></svg>
+                <p class="tile__note" id="oGoalNote">A gentle 400 kcal daily deficit.</p>
+              </div>
+            </div>
+            <div class="card tile">
+              <span class="k mono">Protein</span>
+              <div class="big"><b id="oProtein">125</b><small>g / day</small></div>
+              <div class="ring-row">
+                <svg class="ring ring--deep" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" class="ring__bg"/><circle cx="22" cy="22" r="18" class="ring__fg" id="oProteinRing"/></svg>
+                <p class="tile__note">1.6 g per kg, to keep muscle while you change.</p>
+              </div>
+            </div>
+            <div class="card tile tile--water">
+              <span class="k mono">Water</span>
+              <div class="big"><b id="oWater">2.7</b><small>litres / day</small></div>
+              <div class="glass" aria-hidden="true"><i id="oWaterFill"></i></div>
+            </div>
+            <a class="card tile tile--cta" href="#book" data-book="numbers">
+              <span class="k mono">Put them to work</span>
+              <b>Take these numbers into your first session.</b>
+              <span class="tile__go">Pre-book your place <span aria-hidden="true">→</span></span>
+            </a>
+            <div class="card tile tile--rm">
+              <div class="rm__in">
+                <span class="k mono">One-rep max</span>
+                <div class="seg" role="radiogroup" aria-label="Lift" id="rmLift">
+                  <label><input type="radio" name="rmlift" value="Squat" checked /><span>Squat</span></label>
+                  <label><input type="radio" name="rmlift" value="Bench" /><span>Bench</span></label>
+                  <label><input type="radio" name="rmlift" value="Deadlift" /><span>Deadlift</span></label>
+                </div>
+                <div class="rm__fields">
+                  <div class="range-field"><label class="k mono" for="rmW">Weight lifted</label><output class="range__val" for="rmW" id="outRmW">60 <small>kg</small></output><input type="range" id="rmW" min="20" max="250" step="2.5" value="60" /></div>
+                  <div class="range-field"><label class="k mono" for="rmR">Reps</label><output class="range__val" for="rmR" id="outRmR">5</output><input type="range" id="rmR" min="1" max="12" step="1" value="5" /></div>
+                </div>
+              </div>
+              <div class="rm__out">
+                <span class="k mono" id="rmLabel">Estimated squat max</span>
+                <div class="big"><b id="oRm">70</b><small>kg</small></div>
+                <svg class="rm__bar" id="rmBar" viewBox="0 0 320 84" role="img" aria-label="The bar, loaded"></svg>
+                <p class="tile__note" id="rmNote"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="fineprint">Estimates for healthy adults, not medical advice. BMI uses the lower cut-offs recommended for South Asian adults. One-rep max uses the Epley formula. Test a true max only with a spotter.</p>
+      </div>
+    </section>
+
+    <!-- 03 · THE BUILDING -->
+    <section class="building section" id="building" aria-labelledby="buildingTitle" data-live>
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>3</span> The floor</p>
+            <h2 class="h2" id="buildingTitle">Five zones. <span class="soft">One roof.</span></h2>
+          </div>
+          <p class="lead">Five plates on one bar. Pick a plate to see what happens in that zone, and which goals it suits.</p>
+        </div>
+        <div class="bld" id="bld">
+          <div class="bld__stage">
+            <div class="iso" id="iso"></div>
+            <div class="bld__tabs" id="bldTabs" role="tablist" aria-label="Zones"></div>
+          </div>
+          <article class="bld__panel card" id="bldPanel" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · PROGRAMMES -->
+    <section class="programmes section" id="programmes" aria-labelledby="progTitle">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>4</span> Ways to train</p>
+            <h2 class="h2" id="progTitle">Seven <span class="soft">ways to train.</span></h2>
+          </div>
+          <p class="lead">Heavy, fast, guided or flat out. Open a card to see what it is for and who it suits.</p>
+        </div>
+        <div class="filters" id="progFilters" role="tablist" aria-label="Filter ways to train"></div>
+        <div class="bento" id="progGrid"></div>
+      </div>
+    </section>
+
+    <!-- 05 · COUNTDOWN + FIRST 12 WEEKS -->
+    <section class="hours section" id="hours" aria-labelledby="hoursTitle" data-live>
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>5</span> Countdown</p>
+            <h2 class="h2" id="hoursTitle">Doors open <span class="soft">27 December.</span></h2>
+          </div>
+          <p class="lead">Your first 12 weeks from opening day, built from your answers in the finder. Pick a day to see the session. <span class="tag tag--sample">Example</span></p>
+        </div>
+        <div class="heat-wrap card">
+          <div class="count" id="count" role="timer" aria-label="Time until opening day"></div>
+          <div class="heat" id="heat" role="group" aria-label="Training load by day and week, for the first 12 weeks"></div>
+          <div class="heat__foot"><div class="heat__legend mono" aria-hidden="true"><span>Light</span><i></i><span>Heavy</span></div><p class="heat__now mono" id="heatNow"></p></div>
+          <div class="dayplan" id="dayplan" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · PLANS -->
+    <section class="plans section" id="plans" aria-labelledby="plansTitle">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>6</span> Plans</p>
+            <h2 class="h2" id="plansTitle">Ask the price. <span class="soft">See what it buys.</span></h2>
+          </div>
+          <p class="lead">Prices are not published yet. Ask for one, type it in, and see what each session costs you.</p>
+        </div>
+        <div class="pc" id="pc">
+          <div class="pc__in card">
+            <span class="k mono">Choose a length <span class="tag tag--sample">Example</span></span>
+            <div class="seg seg--big" role="radiogroup" aria-label="Plan duration" id="pcSeg"></div>
+            <span class="k mono pc__k2">On the floor <span class="tag tag--confirm">Inclusions to confirm</span></span>
+            <ul class="ticks" id="pcIncludes"></ul>
+            <span class="k mono pc__k2">Ask about</span>
+            <div class="toggles">
+              <label class="toggle">
+                <input type="checkbox" id="addFirst" />
+                <span class="toggle__ui" aria-hidden="true"></span>
+                <span class="toggle__txt"><b>First 100 offer</b><small>What the pre-booking offer includes is to confirm</small></span>
+              </label>
+              <label class="toggle">
+                <input type="checkbox" id="addPt" />
+                <span class="toggle__ui" aria-hidden="true"></span>
+                <span class="toggle__txt"><b>One-to-one coaching</b><small>Availability and price to confirm</small></span>
+              </label>
+            </div>
+          </div>
+          <div class="pc__out">
+            <div class="pc__top">
+              <span class="k mono">Your plan</span>
+              <span class="pill pill--red">First 100 members</span>
+            </div>
+            <div class="pc__total"><b id="pcTotal">Ask for price</b><span id="pcName">6 months</span></div>
+            <label class="quote"><span class="k mono">Got a quote? Type it in</span><span class="quote__box"><i aria-hidden="true">₹</i><input type="text" inputmode="numeric" id="pcQuote" placeholder="Total price" autocomplete="off" /></span></label>
+            <div class="pc__trio">
+              <div><span class="k mono">Per month</span><b id="pcMonth">Ask</b></div>
+              <div><span class="k mono">Per session</span><b id="pcDay">Ask</b></div>
+              <div><span class="k mono">Sessions</span><b id="pcSave">104</b></div>
+            </div>
+            <p class="pc__pt" id="pcPt" hidden></p>
+            <span class="k mono" id="pcBarsK">Sessions at 4 days a week</span>
+            <div class="pc__bars" id="pcBars" aria-label="Sessions by plan length"></div>
+            <div class="pc__ctas">
+              <a class="btn btn--red mag" href="#book" data-book="plan" id="pcLock">Pre-book this plan <span aria-hidden="true">→</span></a>
+              <a class="btn btn--line-dark" id="pcWa" href="#" target="_blank" rel="noopener">Ask for the price</a>
+            </div>
+            <p class="pc__note">No prices are shown because the gym has not published any. Lengths are examples.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · THE BUILD -->
+    <section class="results section" id="results" aria-labelledby="resultsTitle">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>7</span> The build</p>
+            <h2 class="h2" id="resultsTitle">From bare steel <span class="soft">to first plates.</span></h2>
+          </div>
+          <p class="lead">No member results yet, because the doors have not opened. Here is how the place came together, from the gym's own posts.</p>
+        </div>
+        <div class="res-grid">
+          <div class="card res-chart">
+            <span class="k mono">September to December 2026</span>
+            <div class="dchart" id="dchart"></div>
+          </div>
+          <div class="res-ratings" id="ratings"></div>
+          <button class="card media-tile spot spot--tilt" type="button" data-video="film" data-title="The launch shoot" data-sub="Filmed at Valor, November 2026">
+            <img src="../shared/img/grip.jpg" alt="A lifter setting his grip on the bar at the launch shoot" loading="lazy" />
+            <span class="spotlayer" aria-hidden="true"></span>
+            <span class="media-tile__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="media-tile__cap"><b>The launch shoot</b><small class="mono">November 2026</small></span>
+          </button>
+          <button class="card media-tile spot spot--tilt" type="button" data-video="shed" data-title="The shed" data-sub="Construction, September 2026">
+            <img src="../shared/video/shed.jpg" alt="The steel frame of the building during construction" loading="lazy" />
+            <span class="spotlayer" aria-hidden="true"></span>
+            <span class="media-tile__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="media-tile__cap"><b>The shed</b><small class="mono">September 2026</small></span>
+          </button>
+        </div>
+        <div class="reviews" id="reviews"></div>
+      </div>
+    </section>
+
+    <!-- 08 · COACHES -->
+    <section class="coaches section" id="coaches" aria-labelledby="coachTitle">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>8</span> Coaches</p>
+            <h2 class="h2" id="coachTitle">Built by <span class="soft">a coach.</span></h2>
+          </div>
+          <p class="lead">That is how Valor describes itself. Names, portraits and roles will come from the gym. <span class="tag tag--confirm">To confirm</span></p>
+        </div>
+        <div class="team" id="team"></div>
+      </div>
+    </section>
+
+    <!-- 09 · FAQ -->
+    <section class="faq section" id="faq" aria-labelledby="faqTitle">
+      <div class="container faq__grid">
+        <div>
+          <p class="kicker mono"><span>9</span> Questions</p>
+          <h2 class="h2" id="faqTitle">Before <span class="soft">you ask.</span></h2>
+          <p class="lead">Search, or message the gym on WhatsApp.</p>
+        </div>
+        <div class="faq__box">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <span class="sr-only">Search questions</span>
+            <input type="search" id="faqSearch" placeholder="Try “price”, “timings” or “parking”" autocomplete="off" />
+            <span class="search__count mono" id="faqCount"></span>
+          </label>
+          <div class="faq__list" id="faqList"></div>
+          <div class="faq__empty card" id="faqEmpty" hidden>
+            <p>No answer for that yet.</p>
+            <a class="btn btn--red btn--sm" id="faqAsk" href="#" target="_blank" rel="noopener">Ask on WhatsApp <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · BOOK -->
+    <section class="book section" id="book" aria-labelledby="bookTitle" data-live>
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker mono"><span>10</span> Pre-book</p>
+            <h2 class="h2" id="bookTitle">Be one of <em class="hl">the first 100.</em></h2>
+          </div>
+          <p class="lead">Pick a day to visit, leave your number and send it on WhatsApp. The gym confirms your place and the price.</p>
+        </div>
+        <div class="book__grid">
+          <div class="card booker" id="booker">
+            <form class="bform" id="bform" novalidate>
+              <div class="bstep">
+                <span class="bstep__n mono">1</span>
+                <div class="bstep__body">
+                  <span class="k mono">Pick a day to visit</span>
+                  <div class="days" id="bDays" role="radiogroup" aria-label="Day"></div>
+                </div>
+              </div>
+              <div class="bstep">
+                <span class="bstep__n mono">2</span>
+                <div class="bstep__body">
+                  <span class="k mono">When suits you? <small id="bSlotHint"></small></span>
+                  <div class="slots" id="bSlots" role="radiogroup" aria-label="Part of the day"></div>
+                  <p class="err" id="errSlot" hidden>Pick a day and a part of the day.</p>
+                </div>
+              </div>
+              <div class="bstep">
+                <span class="bstep__n mono">3</span>
+                <div class="bstep__body fields">
+                  <label class="field">
+                    <span class="k mono">Your name</span>
+                    <input type="text" id="bName" autocomplete="name" placeholder="Full name" aria-describedby="errName" />
+                    <span class="err" id="errName" hidden>Please add your name.</span>
+                  </label>
+                  <label class="field">
+                    <span class="k mono">Mobile</span>
+                    <span class="phone"><span class="mono">+91</span><input type="tel" id="bPhone" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" aria-describedby="errPhone" /></span>
+                    <span class="err" id="errPhone" hidden>Enter a 10-digit Indian mobile number.</span>
+                  </label>
+                  <label class="field">
+                    <span class="k mono">Goal</span>
+                    <select id="bGoal"></select>
+                  </label>
+                  <label class="field field--wide">
+                    <span class="k mono">Anything we should know? <small>(optional)</small></span>
+                    <textarea id="bNote" rows="2" placeholder="Old injuries, your current lifts, questions…"></textarea>
+                  </label>
+                </div>
+              </div>
+              <button class="btn btn--red btn--lg btn--block" type="submit" id="bSubmit">Get my pre-booking pass <span aria-hidden="true">→</span></button>
+              <p class="fineprint">This is a mockup. Nothing is sent until you choose WhatsApp.</p>
+            </form>
+            <div class="ticket" id="ticket" hidden tabindex="-1" aria-live="polite"></div>
+          </div>
+
+          <aside class="visit card" aria-label="Visit the gym">
+            <div class="visit__map">
+              <iframe class="gmap" id="gmap" title="Map: Valor Strength, Shivam Vihar, Kedarpur, Dehradun" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <a class="btn btn--line btn--sm cmap__open" id="mapOpen" href="#" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="visit__body">
+              <span class="status status--lg mono" id="visitStatus"><i></i><span></span></span>
+              <address id="visitAddr"></address>
+              <ul class="hours-list" id="hoursList"></ul>
+              <div class="visit__btns">
+                <a class="btn btn--ink btn--sm" id="vDir" href="#" target="_blank" rel="noopener">Directions</a>
+                <a class="btn btn--line btn--sm" id="vCall" href="#">Call</a>
+                <a class="btn btn--line btn--sm" id="vWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="btn btn--line btn--sm" id="vMail" href="#">Email</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="foot" data-live>
+    <div class="container">
+      <div class="foot__top">
+        <p class="foot__big">Find your <em class="hl">strength.</em></p>
+        <a class="btn btn--red btn--lg mag" href="#book" data-book="footer">Pre-book your place <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="foot__cols">
+        <div class="foot__brand">
+          <img class="foot__logo" src="../shared/brand/logo-dark-bg.svg" alt="Valor Strength" width="203" height="48" loading="lazy" />
+          <p class="foot__line">Stronger people create a better world.</p>
+        </div>
+        <nav aria-label="Footer">
+          <span class="k mono">Explore</span>
+          <div class="foot__links"><a href="#solutions">Finder</a><a href="#method">Method</a><a href="#numbers">Numbers</a><a href="#building">Five zones</a><a href="#programmes">Ways to train</a><a href="#hours">Countdown</a><a href="#plans">Plans</a><a href="#results">The build</a><a href="#coaches">Coaches</a><a href="#faq">Questions</a></div>
+        </nav>
+        <div>
+          <span class="k mono">Visit</span>
+          <p id="footAddr"></p>
+          <p id="footHours"></p>
+        </div>
+        <div>
+          <span class="k mono">Talk to us</span>
+          <a id="fCall" href="#"></a>
+          <a id="fWa" href="#" target="_blank" rel="noopener"></a>
+          <a id="fMail" href="#"></a>
+          <a id="fIg" href="#" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="foot__base mono">
+        <span>© <span id="year">2026</span> Valor Strength, Dehradun</span>
+        <span>Mockup C, “Find your strength”: a design for discussion. Photos and clips come from Valor's own posts, unless marked 3D render. Items tagged Example or To confirm are placeholders.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK BAR -->
+  <nav class="quickbar" id="quickbar" aria-label="Quick actions">
+    <a class="qb qb--book" href="#book" data-book="quickbar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Pre-book</span></a>
+    <a class="qb" id="qbWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 01-11.8 7L4 20l1.1-4A8 8 0 1120 12z"/><path d="M9 9.5c.3 1.8 1.9 3.9 4.5 4.8l1.2-1.1 1.8.8-.4 1.5c-3.6.2-7.3-3.4-7.5-7l1.5-.5.9 1.5z"/></svg><span>WhatsApp</span></a>
+    <a class="qb" id="qbCall" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg><span>Call</span></a>
+  </nav>
+
+  <!-- TRAINING SHEET -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__scrim" data-close></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+      <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
+      <div class="sheet__content" id="sheetContent"></div>
+    </div>
+  </div>
+
+  <!-- VIDEO MODAL -->
+  <div class="vmodal" id="vmodal" hidden>
+    <div class="vmodal__scrim" data-close></div>
+    <div class="vmodal__panel" role="dialog" aria-modal="true" aria-labelledby="vTitle" tabindex="-1">
+      <button class="vmodal__close" type="button" data-close aria-label="Close video">✕</button>
+      <video id="vPlayer" muted controls playsinline preload="none"></video>
+      <div class="vmodal__cap"><b id="vTitle"></b><small class="mono" id="vSub"></small></div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Native scrolling on purpose: a JS smooth-scroll library judders on high-refresh / large monitors -->
+  <script src="motion.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

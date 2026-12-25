@@ -1,0 +1,460 @@
+{
+  "videos": {
+    "plate": {
+      "id": "plate",
+      "label": "A hand loading a bumper plate",
+      "width": 720,
+      "height": 1280,
+      "duration": 2.666016,
+      "mp4": "/media/video/plate.mp4",
+      "webm": "/media/video/plate.webm",
+      "poster": "/media/video/plate.jpg",
+      "posterAvif": "/media/video/plate.avif",
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQAwCdASoQABwAPu1Ct1apoqakGAEwHYlAAAudgAINf6yM0r1rkiIA/vQcBhHU8AzSsqA+i/ukJUtRGxl1FbJtgnTDBFVEqpUnv3Bpe2YI9alwqD4TONtihTZX3drK/04NVpRj/M7z/rRFatRcAuZGQTDERnd2QNZQIoLPZFkc3s8ESfKMtIAA"
+    },
+    "film": {
+      "id": "film",
+      "label": "Launch shoot montage: chalk, plates, squat, bar drop",
+      "width": 720,
+      "height": 1280,
+      "duration": 5.966667,
+      "mp4": "/media/video/film.mp4",
+      "webm": "/media/video/film.webm",
+      "poster": "/media/video/film.jpg",
+      "posterAvif": "/media/video/film.avif",
+      "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwAwCdASoQABwAPu1orU2ppqSiMAgBMB2JZQC+SCHfBIMTmu/YAAD+9CpuOBtZRNwMducwBoR3YRaRorNiewGRUnPnmZEdQyU6hFhq1JuR5PgwcT2KgCbMLo/w1ngasdYkVl3B5SJDvPdrXHI2Pu8YG2IgmLCRnfVOmZ1tvMuvQEgswAA="
+    },
+    "grip": {
+      "id": "grip",
+      "label": "Lifter checking a red plate",
+      "width": 720,
+      "height": 1280,
+      "duration": 3.166667,
+      "mp4": "/media/video/grip.mp4",
+      "webm": "/media/video/grip.webm",
+      "poster": "/media/video/grip.jpg",
+      "posterAvif": "/media/video/grip.avif",
+      "placeholder": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAADQBACdASoQABwAPu1iqk4ppaQiMAgBMB2JbAC7LwAB1X+JjHGKtpS2VJOdmwcK0AD+8qRtdpio0Gyl4jKieoHltY+veEaAau6Fig43n2CU4p5AAUxbBnDxR+WN2EP+dNk+bjSzzM0Rs0Bcr/4tP87cGDcmIE9ZtIJ32wyFW4lbV2OHwv7g73YUptG90h1Yml/erhi5aBnfmaTgpPhZAiLdMiuBM7xkHuvH3VuGT/UrLyJPhZkP9D//b+beI2LsfikSAGZpIq1d+00mDsnIt2CT9HgAAA=="
+    },
+    "chalk": {
+      "id": "chalk",
+      "label": "Chalked hands clapping",
+      "width": 720,
+      "height": 1280,
+      "duration": 3.333333,
+      "mp4": "/media/video/chalk.mp4",
+      "webm": "/media/video/chalk.webm",
+      "poster": "/media/video/chalk.jpg",
+      "posterAvif": "/media/video/chalk.avif",
+      "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoQABwAPu1kqU2ppaQiMAgBMB2JZgAAXBuwZiemQ81RbrvDThv9cAD+8QOEA+fzYmxLA2y7DdfLpBjdcH24O4WniIf0ucyL5saDgWpBpMb9Fii/V3N0MZlJ5dJ3oysQfK30R9QLFCf7UUwKzhiKDClGKiSR0V2cN6q5MytFfAblozn5RKGfxmzsWqHkAAAA"
+    },
+    "squat": {
+      "id": "squat",
+      "label": "Back squat in the rack",
+      "width": 720,
+      "height": 1280,
+      "duration": 2.766016,
+      "mp4": "/media/video/squat.mp4",
+      "webm": "/media/video/squat.webm",
+      "poster": "/media/video/squat.jpg",
+      "posterAvif": "/media/video/squat.avif",
+      "placeholder": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYgAD5SoLpbdEChzFsnx+t8gGNJAA/vKkFqO5M6aNBGOTBgFdDVuG7G0d4Mt0P9PnIw4BqcIDS11AQMGRWp8kxhz7q+zn/HwUMHhgl5mlBznFm/J1Pl57KovFMmNzq1CBDoATC5eJhdH2SnLLxEzhM9FInaJp7iPsa/xDd8RAsfMuOTlLJkGMKVAKuMqaVozXrhMWoAIkGNAA"
+    },
+    "squat-back": {
+      "id": "squat-back",
+      "label": "Back squat seen from behind",
+      "width": 720,
+      "height": 1280,
+      "duration": 2.233333,
+      "mp4": "/media/video/squat-back.mp4",
+      "webm": "/media/video/squat-back.webm",
+      "poster": "/media/video/squat-back.jpg",
+      "posterAvif": "/media/video/squat-back.avif",
+      "placeholder": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASoQABwAPu1kqU2ppaQiMAgBMB2JYwCdAafAeK5TrY0y3n0rDnSLFyAAAP7sTWbWJDBeURJmY0pWf+Sdt9D0/Ys/ef41s3EvAEgomXR1zBtZcg/gODO9/DND3irmPimWf+Tsvr3L1ApU25xtsRX5Nl/M03GdqSIdQ6wqjhTv+AAD8QjWLVIbuc+ke8oCfWWksJV4H4Z1A3nLLmJ1+vdaJBsNsSDgAA=="
+    },
+    "drop": {
+      "id": "drop",
+      "label": "Loaded bar on the platform",
+      "width": 720,
+      "height": 1280,
+      "duration": 2.333333,
+      "mp4": "/media/video/drop.mp4",
+      "webm": "/media/video/drop.webm",
+      "poster": "/media/video/drop.jpg",
+      "posterAvif": "/media/video/drop.avif",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdABD0Pk5WtH1ZNAD+8y6mnSE8PXKTEzeseo+hJc9jrWWABWbHZg6Z2LlNNf43PV3/oSwrz5E0RuGZ0KaWQxLiaAAlfJflfW0NIulK/vbhgLlhPcKVX/Nw72zUwof9YLAP/PuV222quzYPK/laIe1/DWZPragAAA=="
+    },
+    "snatch": {
+      "id": "snatch",
+      "label": "Snatch on the wooden platform",
+      "width": 720,
+      "height": 1000,
+      "duration": 2.4,
+      "mp4": "/media/video/snatch.mp4",
+      "webm": "/media/video/snatch.webm",
+      "poster": "/media/video/snatch.jpg",
+      "posterAvif": "/media/video/snatch.avif",
+      "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoQABYAPu1iqU2ppaOiMAgBMB2JaACAAAhE3jQ2rJxUXLE/0lzgAP6e1jCVeDtmiX9nhFWMIgC6Rhr2YA1I4TVnAyYlaDqdkxF/KfQ25UFJKjWnw7/uxnjuHyKssQjuamwOB68IxyRzudpuRvFl9/7WPsgebPffBJFlOiBIWgG8K8+xDq+RGAAA"
+    },
+    "jerk": {
+      "id": "jerk",
+      "label": "Split jerk with green plates",
+      "width": 720,
+      "height": 1000,
+      "duration": 2.8,
+      "mp4": "/media/video/jerk.mp4",
+      "webm": "/media/video/jerk.webm",
+      "poster": "/media/video/jerk.jpg",
+      "posterAvif": "/media/video/jerk.avif",
+      "placeholder": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoQABYAPu1orU2ppqSiMAgBMB2JaADCgYr8w4f3CHjfJwtEkSwEAAD++ewb9jvxkWV+/qVvd402VPdxOCjmWDwG/THGOs2qUUH1buo+jplyzqxW4EYGqD03tSfjuuJWPyYo8LLgdOY554khIhyC+9yDJ7KMfNxKWfXMa3XXjWfLGtFoFTzhPMGDvabvdhZZDY3z1PlW2wXHvgGAAAA="
+    },
+    "stairs": {
+      "id": "stairs",
+      "label": "Jumps up the timber stairs",
+      "width": 720,
+      "height": 1000,
+      "duration": 5.4,
+      "mp4": "/media/video/stairs.mp4",
+      "webm": "/media/video/stairs.webm",
+      "poster": "/media/video/stairs.jpg",
+      "posterAvif": "/media/video/stairs.avif",
+      "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JaACdABKsTdxP6nvQp1nAAP6DWgHAC3MT0Ykc9IbTEtOtorXdS1egscgdaP0LF0I2NCwNGPb8hAic1eedF7KuJKsmWuRdxIAsB3P1GGijRNR3epReXcbp+/0PctOjfZSYFnP+Je1KgcRhYEbfX91/4Ld48Be2nReFh8pVHwKKp4Lyr3RmkdXK0/gVsveL+AA="
+    },
+    "hall": {
+      "id": "hall",
+      "label": "Walking the empty training floor",
+      "width": 720,
+      "height": 1000,
+      "duration": 4.133333,
+      "mp4": "/media/video/hall.mp4",
+      "webm": "/media/video/hall.webm",
+      "poster": "/media/video/hall.jpg",
+      "posterAvif": "/media/video/hall.avif",
+      "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JQAAKVLo3aSkJqxAx/DAA+t8MfAJJbGzpnAFynvmp3CEEyVRnOAZO7S7fyXTScMc8H6Kfq3AAAA=="
+    },
+    "shed": {
+      "id": "shed",
+      "label": "The steel shed during construction",
+      "width": 1276,
+      "height": 718,
+      "duration": 4.166667,
+      "mp4": "/media/video/shed.mp4",
+      "webm": "/media/video/shed.webm",
+      "poster": "/media/video/shed.jpg",
+      "posterAvif": "/media/video/shed.avif",
+      "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkAA4BaJaQAAug1bV41wAD+fq9XsbHjDzEA/lV1RAKj0lxQx4PFYaX7vbLHjAg9gAAA"
+    }
+  },
+  "images": {
+    "plate": {
+      "id": "plate",
+      "label": "plate",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/plate",
+      "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoQABwAPu1mq04ppaQiMAgBMB2JQAB8mUG//HzW2FEtpsn8AqytVAD+8qK+yimXal3ykdd6ytDXdSA7ueTroPPSRRHi30ACZa9vZBEfPQGMrvPE6kYi+AL/hBX7FLdwj9/Yk3DXo/2JrbneDplucJfoRJ3O0m2kPIOWV0/LFUq4ASp4fg/GVzTlGEoGVVTdusOt/Snw6oAAAA=="
+    },
+    "chalk": {
+      "id": "chalk",
+      "label": "chalk",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/chalk",
+      "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZgB3AARSs0+osjKewAdd50AA/u7NFCjUVwKuUuGsW1lOqsb+qK4P6N/sTQTjc6YcfHFIG9At4szhocj7MIfdS938ISgmnfz05W6+pZRIwxeKfOvsu3B3TJXGMY7p/Mc2OE+APtL2f4mwqUB+9Bl8aE2EGqTtnlMEnO8gAAA="
+    },
+    "grip": {
+      "id": "grip",
+      "label": "grip",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/grip",
+      "placeholder": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBACdASoQABwALrV2u12jqampiYC0S2AF2XgArCLcVjMUGlFGy+i6VpltIAD+9uFchbYIe855yOYdMxzVoW5D2aBxbmpAQ5+Xbj/Dx6UgblngNfTYmi7ZjDXA50t1r75IPeaGZTSHGNdTyOAsz5AGgcaErl4L/7ZMOL9xU0nL7a78xLUGH5Zae6sX3QKactb3XpCy9nLNK+cSG/ky4/SLbGnvy4+IHYTZqhZzoZi9XjB4ZLwKlZny1kBovL41Ke4AAA=="
+    },
+    "drop": {
+      "id": "drop",
+      "label": "drop",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/drop",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JbACsB2gARJXSh61Hw38AAP7xIZ/h662TWBNCzzO4DjNTEDTBIWZ+l6auDz6+WOsBaGkj2TumeQ4H1bhRc5oCM3OQ52/8CvJQHHH5YtcvjXn5765v9YfpaBhIjobWPnGF1Qi4yn0N+6HFjjzBpX+89NnOnGMcH4AAAA=="
+    },
+    "snatch": {
+      "id": "snatch",
+      "label": "snatch",
+      "width": 720,
+      "height": 1000,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/snatch",
+      "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoQABYAPu1iqU2ppaOiMAgBMB2JYwAAYdlcbHqcuyZ0lHzWWAD+5GDLL25NG+m4c2Nqy3IqFotO3oM4nv8ucVhp65D1ZwRscyHJktRLu3dcyytxu6sqO6PUuXzgeAHWdD65S3FetIIE/hL1dlWEhHgYNFjC+Dw6LAHlEtRbQAA="
+    },
+    "jerk": {
+      "id": "jerk",
+      "label": "jerk",
+      "width": 720,
+      "height": 1000,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/jerk",
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABYAPu1iqk4ppaQiMAgBMB2JZgAAQkWtyQiOeiEvzAAA/nGIyaf88W08ewiH6lkalcMseZ6nszPKyNuG7y81Bam3IiDtVhnWUGaJsJvmV/6iDcT9agoWVsiwbZoHQ0ikxyvQ/e+wVyLv/bJWBiCd0/MyRv6by5qAjqkk/0xgRsZAAAA="
+    },
+    "squat": {
+      "id": "squat",
+      "label": "squat",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/squat",
+      "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZgC7MoAlvEo7NNu6WR1MUbSe3IAA/v3eyGczmVz1eW8C72MtJMjv/hRFzrrOY78vyvu33cORCYWJkuKr2UEb9sX/6pKMdh/+Y0ivOsf+z4Hawju9DZ9AEj7KQ4fWeK6uaCcQRvqBF1o2MN98xPd6lvZX7t4FsaiYYuFODGFEE9JpUwjDYTd8DWxpwAAA"
+    },
+    "deadlift": {
+      "id": "deadlift",
+      "label": "deadlift",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/deadlift",
+      "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoQABwAPu1iqk4ppaQiMAgBMB2JZwDKAYqYtWWnVOuiTZoicAD+/konpHjA3Rlv4Sj0cVjUVV4z6BwkJWyDA/fx830bpLzO/gG9YcrLCCA2knL1MLEK0AAA"
+    },
+    "squat-back": {
+      "id": "squat-back",
+      "label": "squat-back",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/squat-back",
+      "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoQABwAPu1iqU2ppaQiMAgBMB2JYwCdBagSAiUg0ugw4GCDX6LZJ6EAAP776Svm0u0OLA5Q9NLsV3ciifN8xiTSvHfHmHi/P14v8ZkpKSqF7uwBfCrF5XSRZUhuVTLiMYEgekfQD5kEmm1zn/ShwGDJ8pBFhxqdeI+TobU3Er0+g75NEsZEc1dp/F6UN7E/aEuYW4dfxOZS+9XIunbAAA=="
+    },
+    "hall": {
+      "id": "hall",
+      "label": "hall",
+      "width": 720,
+      "height": 1000,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/hall",
+      "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JQAAKRLJZXAwAAPOBUbo/EGU1uI2QH6V17dM1ReRGgaZa3nAMndpr2W48joN56YMO4z5JHIqlAAAA"
+    },
+    "stairs": {
+      "id": "stairs",
+      "label": "stairs",
+      "width": 720,
+      "height": 1000,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/stairs",
+      "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoQABYAPu1iqU2ppaOiMAgBMB2JbACdMoR3ABcTNK8eU8WDvpewAP6+fUSm5KOMbyLetmqUr86Wn3B2ZsrTiSD/MrbQ2IQimw+TIMkSSJaVQgi11UdPBA+rxoOiaQI6ei8ogUAiwzcGwkJfaeQjEA0lfScCwRQA"
+    },
+    "render-floor": {
+      "id": "render-floor",
+      "label": "render-floor",
+      "width": 1276,
+      "height": 300,
+      "widths": [
+        360,
+        720,
+        1130,
+        1276
+      ],
+      "base": "/media/img/render-floor",
+      "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAQAA4BaJZQCdAELzp5wCAD+0P1+xKhMqmO99UXV2+7BdH43dq0zgI//0cAA"
+    },
+    "render-sled": {
+      "id": "render-sled",
+      "label": "render-sled",
+      "width": 1276,
+      "height": 454,
+      "widths": [
+        360,
+        720,
+        1130,
+        1276
+      ],
+      "base": "/media/img/render-sled",
+      "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAYAA4BaJZwAAj2f+QUAAP7urzov/FKp7ZV3VckLHmvUPc/Y/w6/SRzglW5YUb7i5gWAAAA="
+    },
+    "building": {
+      "id": "building",
+      "label": "Front of the Valor Strength building with its sign",
+      "width": 1600,
+      "height": 904,
+      "widths": [
+        360,
+        720,
+        1130,
+        1600
+      ],
+      "base": "/media/img/building",
+      "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQAAkAA4BaJQBOgCGE3ygAAP7CFyM9Pbay2jWjzszsPc+Hwie++Lbd48S0ICJ4y/SsU9nLAtPrtS23orCJyEAX4zG3vmaDqAAAAA=="
+    },
+    "delivery": {
+      "id": "delivery",
+      "label": "Unboxing the first 20 kg plate",
+      "width": 512,
+      "height": 640,
+      "widths": [
+        360,
+        512
+      ],
+      "base": "/media/img/delivery",
+      "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JQBdgA8O3mXbRtWtYRgDgAP7k5kkgckIl2p0s5TyvdVr5RLpX9FXhEgxFeEJPtoNhUGGCJznzwAAA"
+    },
+    "roof": {
+      "id": "roof",
+      "label": "Steel roof trusses during the fit-out",
+      "width": 720,
+      "height": 530,
+      "widths": [
+        360,
+        720
+      ],
+      "base": "/media/img/roof",
+      "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJZQCdAD2Kf3TQAD+9I7HJi4aERwmoESRh0a0nrADGVqoZIFx0YM9/LD60ZkbD43kAng6EvD8Yl+wAAA="
+    },
+    "shed": {
+      "id": "shed",
+      "label": "The steel shed during construction",
+      "width": 1276,
+      "height": 718,
+      "widths": [
+        360,
+        720,
+        1130,
+        1276
+      ],
+      "base": "/media/img/shed",
+      "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAkAA4BaJaQAAvkRTaC1kAD+3V1Ib/v1IjVp9Rj9saZW1PCo1ScT479eRAFFKbugSUAAAAA="
+    },
+    "shed-tall": {
+      "id": "shed-tall",
+      "label": "The steel shed during construction, front on",
+      "width": 574,
+      "height": 718,
+      "widths": [
+        360,
+        574
+      ],
+      "base": "/media/img/shed-tall",
+      "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQAAUqXGoj8X7RkL69AA/qXtyy/xGfDNTE59qGh4lgQ+fSz/VKAZoNxBPpMiuaB0QD9ejQ7jwnoELCmeVStN/IkYAAAA"
+    },
+    "building-tall": {
+      "id": "building-tall",
+      "label": "The building front, December 2026",
+      "width": 675,
+      "height": 844,
+      "widths": [
+        360,
+        675
+      ],
+      "base": "/media/img/building-tall",
+      "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoQABQAPu1iqk2ppaQiMAgBMB2JQBOgBDoDjcHvAyyzrgAA/XjblTLkntzxWWVyvl/pZfgVI94ZxgCmU94yCWzazaQHsMHzkbvNQ3jRoKgQVqIYTH6tl3gHfykR5G+ZK9lsAnGclgAAAA=="
+    }
+  },
+  "backgrounds": {
+    "platform": {
+      "id": "platform",
+      "label": "Snatch on the wooden platform",
+      "pano": {
+        "width": 720,
+        "height": 432,
+        "widths": [
+          360,
+          720
+        ],
+        "base": "/media/img/bg-platform"
+      },
+      "portrait": {
+        "width": 720,
+        "height": 1000,
+        "widths": [
+          360,
+          720
+        ],
+        "base": "/media/img/bg-platform-tall"
+      },
+      "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAoAA4BaJYgAAxbLW09BQAAA/q1wtOMay5+0+nZjgvhwP95GfRYl5fciad31+E9JRnfgAUl7DuavsRVrAuliWVUqQ27AAAA="
+    },
+    "floor": {
+      "id": "floor",
+      "label": "The rack under low light",
+      "pano": {
+        "width": 720,
+        "height": 450,
+        "widths": [
+          360,
+          720
+        ],
+        "base": "/media/img/bg-floor"
+      },
+      "portrait": {
+        "width": 720,
+        "height": 1280,
+        "widths": [
+          360,
+          720
+        ],
+        "base": "/media/img/bg-floor-tall"
+      },
+      "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAoAA4BaJQBdgCHgeynM5neQAP73vkXWfGoZ/9IBqBBU7OHFStZHxMAH837kGi5/mVDjCWQy4PB1iBemcm+uMSLlosah+f1dglQkAAA="
+    },
+    "building": {
+      "id": "building",
+      "label": "Building front",
+      "pano": {
+        "width": 1600,
+        "height": 904,
+        "widths": [
+          360,
+          720,
+          1130,
+          1600
+        ],
+        "base": "/media/img/bg-building"
+      },
+      "portrait": {
+        "width": 859,
+        "height": 904,
+        "widths": [
+          360,
+          720,
+          859
+        ],
+        "base": "/media/img/bg-building-tall"
+      },
+      "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQAAkAA4BaJQBOgCGE3ygAAP7CFyM9Pbay2jWjzszsPc+Hwie++Lbd48S0ICJ4y/SsU9nLAtPrtS23orCJyEAX4zG3vmaDqAAAAA=="
+    }
+  }
+}

@@ -1,0 +1,12 @@
+/* Hero barbell → section 02 hand-off (Philosophy.tsx, desktop + motion OK only) */
+.bell-travel {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  pointer-events: none;
+  visibility: hidden;
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+}
+.philosophy .ph-stage { opacity: var(--arrive, 1); }

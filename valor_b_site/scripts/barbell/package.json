@@ -1,0 +1,14 @@
+{
+  "name": "valor-barbell-render",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": {
+    "@fontsource/anton": "^5.2.0",
+    "puppeteer-core": "^24.0.0",
+    "sharp": "^0.34.0",
+    "three": "0.170.0",
+    "three-gpu-pathtracer": "0.0.23",
+    "three-mesh-bvh": "0.7.8"
+  }
+}

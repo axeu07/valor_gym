@@ -1,0 +1,95 @@
+
+
+/* ── shared: no forced full-screen height, tighter padding, smaller headings ── */
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit).section {
+  min-height: 0;
+  padding-block: clamp(44px, 5vw, 76px);
+}
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit) .h-mega,
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit) .h-display {
+  font-size: clamp(2.1rem, 4.2vw, 4.4rem);
+  line-height: 0.92;
+}
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit) .ghost-num { font-size: clamp(6rem, 15vw, 16rem); }
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit) .section-head { margin-bottom: clamp(16px, 2vw, 28px); }
+:is(#zones, #coaches, #crew, #proof, #plans, #book, #visit) .lede { margin-top: 12px; font-size: clamp(15px, 1.15vw, 17px); }
+
+#zones .rs-hygiene { margin-top: 18px; font-size: 14px; }
+#zones .lk-cabinet { max-width: 640px; margin-left: auto; padding: 10px; }
+#zones .lk-sign { margin-bottom: 8px; padding: 4px 14px; }
+#zones .lk-sign .code { font-size: 15px; }
+#zones .lk-grid { gap: 12px 20px; }
+#zones .lk-media { aspect-ratio: 16 / 10; margin-bottom: 8px; }
+#zones .lk-inside { padding: 8px 8px 12px; }
+#zones .lk-inside h3 { font-size: 17px; }
+#zones .lk-inside h3 .code { font-size: 11px; }
+#zones .lk-inside p { font-size: 12.5px; margin-top: 4px; }
+#zones .lk-face { gap: 8px; padding: 10px; }
+#zones .lk-mark { font-size: clamp(20px, 1.8vw, 30px); }
+#zones .lk-plate .code { font-size: 14px; }
+#zones .lk-tag { height: 44px; width: 18px; margin-left: -9px; }
+#zones .lk-menu { margin-top: 30px; padding: 16px 18px; max-width: 400px; }
+#zones .lk-menu-line { font-size: 20px; margin: 4px 0 10px; }
+#zones .lk-menu-rows { gap: 8px; margin-bottom: 10px; }
+
+@media (max-width: 560px) {
+  #zones .lk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #zones .lk-inside h3 { font-size: 15px; flex-direction: column; gap: 2px; }
+  #zones .lk-inside p { font-size: 12px; }
+  #zones .lk-vent, #zones .lk-name { display: none; }
+}
+
+#coaches .ss-name { padding: 12px 4px; }
+#coaches .ss-text { font-size: clamp(26px, 3.2vw, 48px); }
+#coaches .ss-arrow { font-size: 22px; }
+
+#crew .tb-events { gap: 12px; }
+#crew .tb-events li { padding: 14px 18px; }
+#crew .tb-events h3 { font-size: 21px; }
+#crew .tb-strip { margin-top: 24px; gap: 14px; padding-bottom: 12px; }
+#crew .tb-frame { width: clamp(140px, 14vw, 190px); }
+#crew .tb-follow { margin-top: 16px; }
+
+/* ── 08 Proof (reviews + progress; layout in results.css) ── */
+#proof .pf-numbers { margin-bottom: 28px; }
+#proof .pf-num dd { width: min(100%, 170px); font-size: clamp(30px, 3.2vw, 52px); }
+#proof .pf-themes { gap: 16px; }
+#proof .pf-themes h3 { font-size: 16px; }
+#proof .pf-themes p { font-size: 14px; }
+#proof .pf-note { margin-top: 20px; }
+
+/* ── 10 Plans ── */
+#plans .pl-card { padding: 18px 18px; gap: 8px; }
+#plans .pl-card h3 { font-size: 22px; }
+#plans .pl-price { font-size: 34px; }
+#plans .pl-call { font-size: 20px; }
+
+/* ── 13 Visit ── */
+
+/* ── footer: smaller giant wordmark ── */
+.footer .ft-giant { font-size: 17vw; margin-top: -8vw; } /* overridden below for the one-screen footer */
+.footer { padding-bottom: 72px; }
+.footer .footer-base { margin-top: 20px; }
+
+.footer :is(.ft-giant, .ft-giant-outline, .ft-fill, .ft-fill-inner) { text-align: center; }
+.footer .ft-giant-outline { display: block; width: 100%; }
+
+/* Visit merged into the footer: actions left, building photo right */
+.vs-merged { position: relative; padding-block: clamp(40px, 5vh, 64px) 0; }
+.vs-merged .vs-grid { align-items: center; }
+.vs-photo { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; max-height: 34vh; width: 100%; background: var(--ink-2); border: 1px solid var(--line); }
+.vs-photo picture, .vs-photo img, .vs-photo iframe { display: block; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.vs-photo iframe { filter: grayscale(0.6) contrast(1.05); }
+.vs-photo-toggle { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: rgb(10 10 10 / 0.78); backdrop-filter: blur(6px); color: var(--chalk); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.vs-photo-toggle:hover { border-color: var(--red); }
+.vs-photo-toggle .vs-pin { width: 10px; height: 10px; box-shadow: 0 0 0 4px rgb(224 20 12 / 0.25); }
+
+.vs-merged .section-head::after { margin-top: 16px; }
+.vs-merged .vs-actions { margin-top: 16px; }
+.footer .ft-hero { padding-top: 0; margin-top: clamp(-40px, -3vw, -16px); }
+.footer .ft-truss .truss { display: block; width: 100%; height: clamp(110px, 13vw, 200px); }
+.footer .ft-giant { font-size: clamp(64px, 10.5vw, 200px); margin-top: clamp(-130px, -7vw, -44px); }
+.footer .footer-grid { padding-top: 16px; gap: 24px; }
+.footer .footer-nav { padding-top: 14px; }
+.footer .footer-base { margin-top: 14px; }
+@media (min-width: 1024px) { .vs-merged .vs-photo { justify-self: end; max-width: 760px; } }

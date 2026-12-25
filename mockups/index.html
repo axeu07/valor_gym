@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valor Strength | Three website designs</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="shared/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --paper: #F5F5F2; --ink: #0B0B0B; --mute: #5B5B58; --rule: #CFCFCA; --red: #D4140C; --display: "Anton", Impact, sans-serif; --body: "Inter", system-ui, sans-serif; --edge: clamp(16px, 4vw, 64px); }
+* { box-sizing: border-box; margin: 0; }
+html, body { overflow-x: clip; }
+body { background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--body); }
+.wrap { max-width: 1520px; margin-inline: auto; padding-inline: var(--edge); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 24px; }
+header img { width: 168px; height: auto; }
+h1, h2 { font: 400 clamp(2.75rem, 7vw, 7rem)/1 var(--display); text-transform: uppercase; text-wrap: balance; }
+.intro { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 32px; align-items: end; padding-block: 48px 56px; }
+.intro p { font-size: 1.125rem; }
+.cards { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 24px; padding: 0; list-style: none; }
+.cards li:first-child { grid-column: 1 / -1; } .cards li { grid-column: span 6; }
+.cards a { display: block; color: inherit; text-decoration: none; }
+.shot { overflow: clip; border: 1px solid var(--rule); background: var(--ink); aspect-ratio: 16 / 10; }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 20px; align-items: start; padding-top: 16px; }
+.row b { font: 400 3.5rem/.9 var(--display); color: var(--red); grid-row: span 2; }
+.row h3 { font: 600 1.375rem/1.25 var(--body); } .row p { color: var(--mute); max-width: 62ch; }
+.go { grid-column: 3; grid-row: 1; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: var(--ink); color: var(--paper); font-weight: 600; white-space: nowrap; }
+@media (hover: hover) { .cards a:hover .go { background: var(--red); } }
+.check { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 32px; margin-top: 96px; padding-block: 72px; border-top: 1px solid var(--rule); }
+.check h2 { font-size: clamp(2.25rem, 4vw, 4rem); }
+.check ul { columns: 2; column-gap: 40px; padding: 0; list-style: none; } .check li { break-inside: avoid; padding-block: 12px; border-bottom: 1px solid var(--rule); }
+footer { padding-block: 24px 48px; color: var(--mute); font-size: .9375rem; max-width: 90ch; }
+@media (max-width: 800px) { .intro, .check { grid-template-columns: minmax(0, 1fr); } .cards li { grid-column: 1 / -1; } .check ul { columns: 1; } .row { grid-template-columns: auto minmax(0, 1fr); } .go { grid-column: 1 / -1; grid-row: 3; justify-content: center; margin-top: 12px; } .check { margin-top: 56px; padding-block: 48px; } .shot { aspect-ratio: 4 / 3; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="shared/brand/logo-light-bg.svg" width="168" height="40" alt="Valor Strength"><span>Dehradun, December 2026</span></header>
+  <main>
+    <div class="intro"><h1>Three sites. Pick your fight.</h1><p>Open each one on a laptop and a phone. Choose a favourite, or tell us which parts to mix.</p></div>
+    <ul class="cards">
+      <li><a href="a-underground/index.html"><div class="shot"><img src="shared/previews/a.jpg" width="1440" height="900" alt="Mockup A homepage"></div><div class="row"><b>A</b><h3>Underground</h3><p>Black, white and concrete with acid lime. Hold to lift the bar, bend it with plates, pick your number and spell VALOR as you book.</p><span class="go">Open A</span></div></a></li>
+      <li><a href="b-four-plates/index.html"><div class="shot"><img src="shared/previews/b.jpg" width="1440" height="900" loading="lazy" alt="Mockup B homepage"></div><div class="row"><b>B</b><h3>Four plates, one bar</h3><p>The full cinematic site in Valor red: courage, discipline, power and determination, loaded one plate at a time.</p><span class="go">Open B</span></div></a></li>
+      <li><a href="c-find-your-strength/index.html"><div class="shot"><img src="shared/previews/c.jpg" width="1440" height="900" loading="lazy" alt="Mockup C homepage"></div><div class="row"><b>C</b><h3>Find your strength</h3><p>Bright and interactive: pick a goal and get your zones, your week and your numbers.</p><span class="go">Open C</span></div></a></li>
+    </ul>
+    <section class="check"><h2>Please confirm</h2><ul>
+      <li>Opening time on 27 December, and daily hours</li><li>Membership and pre-booking prices</li><li>Whether +91 96342 04482 is on WhatsApp</li><li>Coach names, photos and certificates</li><li>Programme names, batches and women’s timings</li><li>Whether Valor is a registered HYROX partner</li><li>The original logo file and launch-shoot files</li><li>Permission from everyone shown in the clips</li><li>Photos of the finished interior and its graffiti</li><li>Parking, showers and lockers</li>
+    </ul></section>
+  </main>
+  <footer>Mockups for discussion. Photos and clips come from Valor’s public Instagram and Google Maps listing. Anything tagged “To confirm” or “Sample” is a placeholder, and planned interiors are labelled as 3D renders.</footer>
+</div>
+</body>
+</html>

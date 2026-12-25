@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: http://localhost:4310/b-four-plates/sitemap.xml
